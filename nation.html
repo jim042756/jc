@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Federal STEM Education Resources</title>
+<style>
+  :root {
+    --bg: #f7f9fc;
+    --card: #ffffff;
+    --accent: #0d47a1;
+    --accent-light: #e3f2fd;
+    --text: #1a1a1a;
+    --muted: #555;
+    --border: #e0e6ed;
+    --shadow: 0 2px 8px rgba(0,0,0,0.06);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+  }
+  header {
+    background: linear-gradient(135deg, #0d47a1 0%, #1976d2 100%);
+    color: white;
+    padding: 2.5rem 1.5rem 2rem;
+    text-align: center;
+  }
+  header h1 { margin: 0 0 0.5rem; font-size: 2rem; font-weight: 700; }
+  header p { margin: 0; max-width: 720px; margin-inline: auto; opacity: 0.95; font-size: 1.05rem; }
+  nav {
+    background: white;
+    border-bottom: 1px solid var(--border);
+    padding: 0.75rem 1rem;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  nav a {
+    color: var(--accent);
+    text-decoration: none;
+    margin: 0 0.75rem;
+    font-size: 0.95rem;
+    font-weight: 500;
+  }
+  nav a:hover { text-decoration: underline; }
+  main { max-width: 960px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  section { margin-bottom: 2.5rem; }
+  h2 {
+    font-size: 1.5rem;
+    color: var(--accent);
+    border-bottom: 2px solid var(--accent-light);
+    padding-bottom: 0.35rem;
+    margin-bottom: 1rem;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.1rem 1.25rem;
+    margin-bottom: 0.85rem;
+    box-shadow: var(--shadow);
+  }
+  .card h3 { margin: 0 0 0.4rem; font-size: 1.1rem; }
+  .card h3 a { color: var(--accent); text-decoration: none; }
+  .card h3 a:hover { text-decoration: underline; }
+  .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+  footer {
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+    background: white;
+  }
+  @media (max-width: 600px) {
+    header h1 { font-size: 1.6rem; }
+    nav a { display: inline-block; margin: 0.25rem 0.5rem; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Federal STEM Education Resources</h1>
+  <p>A curated directory of free classroom materials, programs, and opportunities from U.S. federal agencies supporting K–12 and higher STEM education.</p>
+</header>
+<nav>
+  <a href="#nsf">NSF</a>
+  <a href="#noaa">NOAA</a>
+  <a href="#doe">DOE</a>
+  <a href="#dod">DoD</a>
+  <a href="#usgs">USGS</a>
+  <a href="#ed">Dept. of Ed</a>
+  <a href="#nsta">NSTA</a>
+  <a href="#teach">TeachEngineering</a>
+</nav>
+<main>
+  <section id="nsf">
+    <h2>National Science Foundation (NSF)</h2>
+    <div class="card">
+      <h3><a href="https://www.nsf.gov/edu/programs" target="_blank" rel="noopener">NSF Directorate for STEM Education Programs</a></h3>
+      <p>Funding opportunities and programs that support STEM education research, teacher development, scholarships, and workforce preparation across K–12, undergraduate, and graduate levels.</p>
+    </div>
+    <div class="card">
+      <h3><a href="https://www.nsf.gov/focus-areas/engineering/educational-resources" target="_blank" rel="noopener">NSF K–12 Engineering Classroom Resources</a></h3>
+      <p>Lesson plans, activities, videos, and images focused on engineering for K–12 classrooms, including links to TeachEngineering and other free curricula.</p>
+    </div>
+    <div class="card">
+      <h3><a href="https://www.nsf.gov/focus-areas/technology/educational-resources" target="_blank" rel="noopener">NSF Technology Classroom Resources</a></h3>
+      <p>Educational materials highlighting technology, computing, and related STEM topics for classroom use.</p>
+    </div>
+  </section>
+
+  <section id="noaa">
+    <h2>National Oceanic and Atmospheric Administration (NOAA)</h2>
+    <div class="card">
+      <h3><a href="https://www.noaa.gov/education" target="_blank" rel="noopener">NOAA Education Hub</a></h3>
+      <p>Central portal for free resources on weather, climate, oceans, and coastal science for students and educators.</p>
+    </div>
+    <div class="card">
+      <h3><a href="https://www.noaa.gov/education/back-to-school" target="_blank" rel="noopener">NOAA Back-to-School Resource Kits</a></h3>
+      <p>Ready-to-use collections of activities, lessons, and materials designed for the start of the school year.</p>
+    </div>
+    <div class="card">
+      <h3><a href="https://www.noaa.gov/education/opportunities/educators" target="_blank" rel="noopener">NOAA Educator Opportunities</a></h3>
+      <p>Professional development, workshops, grants, and other opportunities for teachers and educators.</p>
+    </div>
+  </section>
+
+  <section id="doe">
+    <h2>U.S. Department of Energy (DOE)</h2>
+    <div class="card">
+      <h3><a href="https://www.energy.gov/topics/doe-stem" target="_blank" rel="noopener">DOE STEM</a></h3>
+      <p>Overview of Department of Energy STEM initiatives, programs, and resources supporting energy literacy and careers.</p>
+    </div>
+    <div class="card">
+      <h3><a href="https://www.energy.gov/doe-stem/search-doe-stem-resources" target="_blank" rel="noopener">DOE STEM Resource Search</a></h3>
+      <p>Searchable database of free STEM educational materials, activities, and tools from DOE laboratories and programs.</p>
+    </div>
+  </section>
+
+  <section id="dod">
+    <h2>Department of Defense (DoD) STEM</h2>
+    <div class="card">
+      <h3><a href="https://dodstem.us/" target="_blank" rel="noopener">DoD STEM</a></h3>
+      <p>Portal for Department of Defense STEM education programs, scholarships, competitions, and career exploration opportunities.</p>
+    </div>
+    <div class="card">
+      <h3><a href="https://dodstem.us/explore/" target="_blank" rel="noopener">DoD STEM Explore</a></h3>
+      <p>Discover hands-on activities, resources, and pathways into STEM careers supported by the Department of Defense.</p>
+    </div>
+  </section>
+
+  <section id="usgs">
+    <h2>U.S. Geological Survey (USGS)</h2>
+    <div class="card">
+      <h3><a href="https://www.usgs.gov/educational-resources" target="_blank" rel="noopener">USGS Educational Resources</a></h3>
+      <p>Lesson plans, data tools, maps, and materials on earth science, water, ecosystems, and natural hazards.</p>
+    </div>
+    <div class="card">
+      <h3><a href="https://www.usgs.gov/youth-and-education-science" target="_blank" rel="noopener">USGS Youth and Education in Science</a></h3>
+      <p>Programs and resources that engage students and youth in science, with a focus on earth and environmental topics.</p>
+    </div>
+  </section>
+
+  <section id="ed">
+    <h2>U.S. Department of Education</h2>
+    <div class="card">
+      <h3><a href="https://www.ed.gov/about/initiatives/you-belong-stem" target="_blank" rel="noopener">YOU Belong in STEM</a></h3>
+      <p>Initiative and resources promoting equity and belonging in STEM education for all students.</p>
+    </div>
+  </section>
+
+  <section id="nsta">
+    <h2>National Science Teaching Association (NSTA)</h2>
+    <div class="card">
+      <h3><a href="https://www.nsta.org/instructional-materials" target="_blank" rel="noopener">NSTA Instructional Materials</a></h3>
+      <p>Curated collection of reviewed instructional materials, lessons, and resources for science teaching.</p>
+    </div>
+    <div class="card">
+      <h3><a href="https://www.nsta.org/press-releases" target="_blank" rel="noopener">NSTA Press / News</a></h3>
+      <p>Latest news, announcements, and press releases related to science education.</p>
+    </div>
+  </section>
+
+  <section id="teach">
+    <h2>TeachEngineering</h2>
+    <div class="card">
+      <h3><a href="https://www.teachengineering.org/" target="_blank" rel="noopener">TeachEngineering (NSF-linked K–12 Lessons)</a></h3>
+      <p>Collection of 1,900+ free, standards-based, teacher-tested K–12 engineering lessons and hands-on activities. Linked from NSF engineering education resources.</p>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>Resource directory compiled from official U.S. federal agency websites. Links open in a new tab. Always verify current program details on the source sites.</p>
+</footer>
+</body>
+</html>

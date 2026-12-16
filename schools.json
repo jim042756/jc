@@ -1,0 +1,946 @@
+[
+  {
+    "School Name": "A. A. Nelson Elementary School",
+    "Grades": "PK-5",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://nelson.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/aanelsonelementary"
+  },
+  {
+    "School Name": "Alfred M. Barbe High School",
+    "Grades": "9-12",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://barbehigh.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/homeofthebucs"
+  },
+  {
+    "School Name": "Barbe Elementary School",
+    "Grades": "PK-5",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://barbeelementary.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/barbepatriots"
+  },
+  {
+    "School Name": "Bell City High School",
+    "Grades": "PK-12",
+    "City": "Bell City",
+    "Parish": "Calcasieu",
+    "Web site": "https://bellcity.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=100094614761784"
+  },
+  {
+    "School Name": "Brentwood Elementary School",
+    "Grades": "PK-5",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://brentwood.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/brentwoodstars"
+  },
+  {
+    "School Name": "College Oaks Elementary School",
+    "Grades": "PK-5",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://collegeoaks.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/buckaroos4560"
+  },
+  {
+    "School Name": "Combre-Fondel Elementary School",
+    "Grades": "KG-5",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://fondel-combre.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/combrefondelelementary"
+  },
+  {
+    "School Name": "Cypress Cove Elementary School",
+    "Grades": "PK-5",
+    "City": "Sulphur",
+    "Parish": "Calcasieu",
+    "Web site": "https://cypresscove.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/cypresscoveelementary"
+  },
+  {
+    "School Name": "Dequincy Elementary School",
+    "Grades": "3-5",
+    "City": "DeQuincy",
+    "Parish": "Calcasieu",
+    "Web site": "https://dequincyelementary.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/DeQuincyElementary"
+  },
+  {
+    "School Name": "Dequincy High School",
+    "Grades": "9-12",
+    "City": "DeQuincy",
+    "Parish": "Calcasieu",
+    "Web site": "https://dequincyhigh.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/DeQuincyHigh"
+  },
+  {
+    "School Name": "Dequincy Middle School",
+    "Grades": "6-8",
+    "City": "DeQuincy",
+    "Parish": "Calcasieu",
+    "Web site": "https://dequincymiddle.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=100070893683572"
+  },
+  {
+    "School Name": "Dequincy Primary School",
+    "Grades": "PK-2",
+    "City": "DeQuincy",
+    "Parish": "Calcasieu",
+    "Web site": "https://dequincyprimary.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/dequincyprimary"
+  },
+  {
+    "School Name": "Dolby Elementary School",
+    "Grades": "PK-5",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://dolby.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/DolbyRams"
+  },
+  {
+    "School Name": "E. K. Key Elementary School",
+    "Grades": "PK-5",
+    "City": "Sulphur",
+    "Parish": "Calcasieu",
+    "Web site": "https://key.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/EKKEYELEMENTARY"
+  },
+  {
+    "School Name": "Fairview Elementary School",
+    "Grades": "PK-5",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://fairview.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/FairviewElementarySchoolLakeCharles"
+  },
+  {
+    "School Name": "F. K. White Middle School",
+    "Grades": "6-8",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://white.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/fkwhitemiddle"
+  },
+  {
+    "School Name": "Frasch Elementary School",
+    "Grades": "PK-5",
+    "City": "Sulphur",
+    "Parish": "Calcasieu",
+    "Web site": "https://frasch.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/fraschelementary"
+  },
+  {
+    "School Name": "Gillis Elementary School",
+    "Grades": "PK-5",
+    "City": "Moss Bluff",
+    "Parish": "Calcasieu",
+    "Web site": "https://gillis.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=100084348002980"
+  },
+  {
+    "School Name": "Henry Heights Elementary School",
+    "Grades": "PK-5",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://henryheights.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/henryheightselementary"
+  },
+  {
+    "School Name": "Iowa High School",
+    "Grades": "6-12",
+    "City": "Iowa",
+    "Parish": "Calcasieu",
+    "Web site": "https://iowa.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=100057356533921"
+  },
+  {
+    "School Name": "Jake Drost School For Exceptional Children",
+    "Grades": "PK-12",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://drost.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/CPSBEarlyChildhood"
+  },
+  {
+    "School Name": "J. I. Watson Elementary School",
+    "Grades": "PK-5",
+    "City": "Iowa",
+    "Parish": "Calcasieu",
+    "Web site": "https://watson.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/JIWatsonElementary"
+  },
+  {
+    "School Name": "John J. Johnson II Elementary School",
+    "Grades": "PK-2",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://johnson.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=61560667322693"
+  },
+  {
+    "School Name": "Lagrange High School",
+    "Grades": "9-12",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://lagrange.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/lggators"
+  },
+  {
+    "School Name": "Leblanc Middle School",
+    "Grades": "6-8",
+    "City": "Sulphur",
+    "Parish": "Calcasieu",
+    "Web site": "https://leblanc.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=100057642961386"
+  },
+  {
+    "School Name": "Lebleu Settlement Elementary School",
+    "Grades": "PK-5",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://lebleusettlement.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=100068536205181"
+  },
+  {
+    "School Name": "Maplewood Elementary School",
+    "Grades": "PK-5",
+    "City": "Sulphur",
+    "Parish": "Calcasieu",
+    "Web site": "https://maplewoodelementary.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/MaplewoodElementaryAstros"
+  },
+  {
+    "School Name": "Maplewood Middle School",
+    "Grades": "6-8",
+    "City": "Sulphur",
+    "Parish": "Calcasieu",
+    "Web site": "https://maplewood.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/MaplewoodMiddle"
+  },
+  {
+    "School Name": "M. J. Kaufman Elementary School",
+    "Grades": "PK-5",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://kaufman.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/KaufmanElementary"
+  },
+  {
+    "School Name": "Moss Bluff Elementary School",
+    "Grades": "PK-5",
+    "City": "Moss Bluff",
+    "Parish": "Calcasieu",
+    "Web site": "https://mossbluffelementary.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=100057197120451"
+  },
+  {
+    "School Name": "Moss Bluff Middle School",
+    "Grades": "6-8",
+    "City": "Moss Bluff",
+    "Parish": "Calcasieu",
+    "Web site": "https://mossbluffmiddle.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/MossBluffMiddle"
+  },
+  {
+    "School Name": "Oak Park Elementary School",
+    "Grades": "PK-5",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://oakparkelementary.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/oakparkelementaryschool"
+  },
+  {
+    "School Name": "Oak Park Middle School",
+    "Grades": "6-8",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://oakparkmiddle.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/oakparkeagles"
+  },
+  {
+    "School Name": "Pearl Watson Elementary School",
+    "Grades": "PK-5",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://pearlwatson.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/pearlwatsonelem"
+  },
+  {
+    "School Name": "Prien Lake Elementary School",
+    "Grades": "PK-5",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://prienlake.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=100063782490452"
+  },
+  {
+    "School Name": "Ralph F. Wilson Elementary School",
+    "Grades": "3-5",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://wilson.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/Ralph.F.Wilson.CenterofOpportunities"
+  },
+  {
+    "School Name": "Ray D. Molo Middle Magnet School",
+    "Grades": "6-8",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://molo.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/MoloMiddleSchool"
+  },
+  {
+    "School Name": "Richard W. Vincent Elementary School",
+    "Grades": "PK-5",
+    "City": "Sulphur",
+    "Parish": "Calcasieu",
+    "Web site": "https://vincent.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/rwvincent"
+  },
+  {
+    "School Name": "Sam Houston High School",
+    "Grades": "9-12",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://samhouston.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/GoBigSam"
+  },
+  {
+    "School Name": "S. J. Welsh Middle School",
+    "Grades": "6-8",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://welsh.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/sjwcolts"
+  },
+  {
+    "School Name": "S. P. Arnett Middle School",
+    "Grades": "6-8",
+    "City": "Westlake",
+    "Parish": "Calcasieu",
+    "Web site": "https://arnett.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/sparnettmiddle"
+  },
+  {
+    "School Name": "Starks High School",
+    "Grades": "PK-12",
+    "City": "Starks",
+    "Parish": "Calcasieu",
+    "Web site": "https://starks.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/StarksHighSchool"
+  },
+  {
+    "School Name": "St. John Elementary School",
+    "Grades": "PK-5",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://stjohn.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/stjohnelementary"
+  },
+  {
+    "School Name": "Sulphur High School",
+    "Grades": "9-12",
+    "City": "Sulphur",
+    "Parish": "Calcasieu",
+    "Web site": "https://sulphur.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/SulphurHS"
+  },
+  {
+    "School Name": "T. H. Watkins Elementary School",
+    "Grades": "KG-5",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://watkins.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/itsaWATKINSthing"
+  },
+  {
+    "School Name": "T. S. Cooley Elementary Magnet School",
+    "Grades": "KG-5",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://cooley.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/CPSBCooley"
+  },
+  {
+    "School Name": "Vincent Settlement Elementary School",
+    "Grades": "PK-5",
+    "City": "Sulphur",
+    "Parish": "Calcasieu",
+    "Web site": "https://vincentsettlement.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/vincentsettlementelementary"
+  },
+  {
+    "School Name": "Vinton Elementary School",
+    "Grades": "PK-5",
+    "City": "Vinton",
+    "Parish": "Calcasieu",
+    "Web site": "https://vintonelementary.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/VintonElementary"
+  },
+  {
+    "School Name": "Vinton High School",
+    "Grades": "9-12",
+    "City": "Vinton",
+    "Parish": "Calcasieu",
+    "Web site": "https://vintonhigh.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/vintonhighschool"
+  },
+  {
+    "School Name": "Vinton Middle School",
+    "Grades": "6-8",
+    "City": "Vinton",
+    "Parish": "Calcasieu",
+    "Web site": "https://vintonmiddle.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/VintonMiddle"
+  },
+  {
+    "School Name": "Washington/Marion Magnet High School",
+    "Grades": "9-12",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://washingtonmarion.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/officialwashingtonmarion"
+  },
+  {
+    "School Name": "Western Heights Elementary School",
+    "Grades": "3-5",
+    "City": "Westlake",
+    "Parish": "Calcasieu",
+    "Web site": "https://westernheights.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/cpsbwhes"
+  },
+  {
+    "School Name": "Westlake High School",
+    "Grades": "9-12",
+    "City": "Westlake",
+    "Parish": "Calcasieu",
+    "Web site": "https://westlake.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/westlakehighrams"
+  },
+  {
+    "School Name": "Westwood Elementary School",
+    "Grades": "PK-2",
+    "City": "Westlake",
+    "Parish": "Calcasieu",
+    "Web site": "https://westwood.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/westwoodprekto2nd"
+  },
+  {
+    "School Name": "W. T. Henning Elementary School",
+    "Grades": "PK-5",
+    "City": "Sulphur",
+    "Parish": "Calcasieu",
+    "Web site": "https://henning.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/wthenning"
+  },
+  {
+    "School Name": "W. W. Lewis Middle School",
+    "Grades": "6-8",
+    "City": "Sulphur",
+    "Parish": "Calcasieu",
+    "Web site": "https://lewis.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/lewismiddleschool"
+  },
+  {
+    "School Name": "Brenda Hunter Headstart",
+    "Grades": "PK",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://hunterheadstart.cpsb.org/",
+    "Facebook page": "https://www.facebook.com/CPSBEarlyChildhood"
+  },
+  {
+    "School Name": "Lake Charles Charter Academy",
+    "Grades": "PK-8",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://lccharter.org/",
+    "Facebook page": "https://www.facebook.com/LakeCharlesCharter"
+  },
+  {
+    "School Name": "Lake Charles College Prep",
+    "Grades": "9-12",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://lccollegeprep.org/",
+    "Facebook page": "https://www.facebook.com/LakeCharlesCollegePrep"
+  },
+  {
+    "School Name": "Southwest Louisiana Charter Academy",
+    "Grades": "PK-8",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://swlacharter.org/",
+    "Facebook page": "https://www.facebook.com/LCCAPreK3"
+  },
+  {
+    "School Name": "Bishop Noland Episcopal Day School",
+    "Grades": "PK-12",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://bishopnoland.org/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=100063715563210"
+  },
+  {
+    "School Name": "Covenant Grace Academy",
+    "Grades": "PK-12",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://covenantgraceacadem.com/",
+    "Facebook page": "https://www.facebook.com/covenantgraceacademy"
+  },
+  {
+    "School Name": "First Baptist Christian Academy",
+    "Grades": "KG-8",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://fbcamb.org/",
+    "Facebook page": "https://www.facebook.com/FBCAMB"
+  },
+  {
+    "School Name": "Immaculate Conception Cathedral School",
+    "Grades": "PK-8",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://iccschool.org/",
+    "Facebook page": "https://www.facebook.com/iccschool"
+  },
+  {
+    "School Name": "Our Lady Queen of Heaven School",
+    "Grades": "PK-8",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://olqh.org/",
+    "Facebook page": "https://www.facebook.com/olqhs"
+  },
+  {
+    "School Name": "Our Lady's School",
+    "Grades": "PK-8",
+    "City": "Sulphur",
+    "Parish": "Calcasieu",
+    "Web site": "https://olc.org/",
+    "Facebook page": "https://www.facebook.com/OLStigers"
+  },
+  {
+    "School Name": "St Margaret Catholic School",
+    "Grades": "PK-8",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://stmc.org/",
+    "Facebook page": "https://www.facebook.com/stmargaretcatholic"
+  },
+  {
+    "School Name": "St. Louis Catholic High School",
+    "Grades": "9-12",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://slchs.org/",
+    "Facebook page": "https://www.facebook.com/slchssaints"
+  },
+  {
+    "School Name": "Lakewood Christian Academy",
+    "Grades": "PK-12",
+    "City": "Lake Charles",
+    "Parish": "Calcasieu",
+    "Web site": "https://lakewoodchristianacademy.org/",
+    "Facebook page": "Lakewood Christian Academy"
+  },
+  {
+    "School Name": "Grand Lake Elementary School",
+    "Grades": "PK-6",
+    "City": "Grand Lake",
+    "Parish": "Cameron",
+    "Web site": "https://gle.camsch.org/",
+    "Facebook page": "https://www.facebook.com/grandlakeelementary"
+  },
+  {
+    "School Name": "Grand Lake High School",
+    "Grades": "7-12",
+    "City": "Grand Lake",
+    "Parish": "Cameron",
+    "Web site": "https://glhs.camsch.org/",
+    "Facebook page": "https://www.facebook.com/GLHSHORNETS"
+  },
+  {
+    "School Name": "Hackberry High School",
+    "Grades": "PK-12",
+    "City": "Hackberry",
+    "Parish": "Cameron",
+    "Web site": "https://hhs.camsch.org/",
+    "Facebook page": "https://www.facebook.com/hhsmightymustangs"
+  },
+  {
+    "School Name": "Johnson Bayou High School",
+    "Grades": "PK-12",
+    "City": "Cameron",
+    "Parish": "Cameron",
+    "Web site": "https://jbhs.camsch.org/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=100057388542369"
+  },
+  {
+    "School Name": "South Cameron High School",
+    "Grades": "PK-12",
+    "City": "Grand Chenier",
+    "Parish": "Cameron",
+    "Web site": "https://schs.camsch.org/",
+    "Facebook page": " "
+  },
+  {
+    "School Name": "Carver Elementary School",
+    "Grades": "2-3",
+    "City": "DeRidder",
+    "Parish": "Beauregard",
+    "Web site": "https://www.beau.k12.la.us/",
+    "Facebook page": " "
+  },
+  {
+    "School Name": "DeRidder High School",
+    "Grades": "8-12",
+    "City": "DeRidder",
+    "Parish": "Beauregard",
+    "Web site": "https://dhs.beau.k12.la.us/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=100057067406980"
+  },
+  {
+    "School Name": "DeRidder Junior High School",
+    "Grades": "6-8",
+    "City": "DeRidder",
+    "Parish": "Beauregard",
+    "Web site": "https://djhs.beau.k12.la.us/",
+    "Facebook page": "https://www.facebook.com/groups/286893241861413"
+  },
+  {
+    "School Name": "East Beauregard Elementary School",
+    "Grades": "PK-5",
+    "City": "DeRidder",
+    "Parish": "Beauregard",
+    "Web site": "https://ebe.beau.k12.la.us/",
+    "Facebook page": " "
+  },
+  {
+    "School Name": "East Beauregard High School",
+    "Grades": "6-12",
+    "City": "DeRidder",
+    "Parish": "Beauregard",
+    "Web site": "https://ebhs.beau.k12.la.us/",
+    "Facebook page": "https://www.facebook.com/groups/1543327642635670"
+  },
+  {
+    "School Name": "K.R. Hanchey Elementary School",
+    "Grades": "PK-1",
+    "City": "DeRidder",
+    "Parish": "Beauregard",
+    "Web site": "https://krh.beau.k12.la.us/",
+    "Facebook page": " "
+  },
+  {
+    "School Name": "Merryville High School",
+    "Grades": "PK-12",
+    "City": "Merryville",
+    "Parish": "Beauregard",
+    "Web site": "https://mhs.beau.k12.la.us/",
+    "Facebook page": "https://www.facebook.com/merryvillehighschool"
+  },
+  {
+    "School Name": "Pine Wood Elementary School",
+    "Grades": "4-5",
+    "City": "DeRidder",
+    "Parish": "Beauregard",
+    "Web site": "https://pwe.beau.k12.la.us/",
+    "Facebook page": " "
+  },
+  {
+    "School Name": "Singer High School",
+    "Grades": "PK-12",
+    "City": "Singer",
+    "Parish": "Beauregard",
+    "Web site": "https://shs.beau.k12.la.us/",
+    "Facebook page": "https://www.facebook.com/SingerHighSchool"
+  },
+  {
+    "School Name": "South Beauregard Elementary School",
+    "Grades": "PK-3",
+    "City": "Longville",
+    "Parish": "Beauregard",
+    "Web site": "https://sbe.beau.k12.la.us/",
+    "Facebook page": " "
+  },
+  {
+    "School Name": "South Beauregard High School",
+    "Grades": "7-12",
+    "City": "Longville",
+    "Parish": "Beauregard",
+    "Web site": "https://sbhs.beau.k12.la.us/",
+    "Facebook page": " "
+  },
+  {
+    "School Name": "South Beauregard Upper Elementary School",
+    "Grades": "4-6",
+    "City": "Longville",
+    "Parish": "Beauregard",
+    "Web site": "https://sbe.beau.k12.la.us/",
+    "Facebook page": " "
+  },
+  {
+    "School Name": "Cornerstone Christian Academy",
+    "Grades": "PK-8",
+    "City": "DeRidder",
+    "Parish": "Beauregard",
+    "Web site": "https://ccderidder.org/",
+    "Facebook page": "https://www.facebook.com/CCAderidder"
+  },
+  {
+    "School Name": "Elizabeth High School",
+    "Grades": "PK-12",
+    "City": "Elizabeth",
+    "Parish": "Allen",
+    "Web site": "https://ehs.allen.k12.la.us/",
+    "Facebook page": "https://www.facebook.com/EHSBulldogs"
+  },
+  {
+    "School Name": "Fairview High School",
+    "Grades": "PK-12",
+    "City": "Grant",
+    "Parish": "Allen",
+    "Web site": "https://fhs.allen.k12.la.us/",
+    "Facebook page": "https://www.facebook.com/panthersfhs"
+  },
+  {
+    "School Name": "Kinder Elementary School",
+    "Grades": "PK-4",
+    "City": "Kinder",
+    "Parish": "Allen",
+    "Web site": "https://kes.allen.k12.la.us/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=100057168291340"
+  },
+  {
+    "School Name": "Kinder High School",
+    "Grades": "8-12",
+    "City": "Kinder",
+    "Parish": "Allen",
+    "Web site": "https://khs.allen.k12.la.us/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=100057152121851"
+  },
+  {
+    "School Name": "Kinder Middle School",
+    "Grades": "5-8",
+    "City": "Kinder",
+    "Parish": "Allen",
+    "Web site": "https://kms.allen.k12.la.us/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=100068332241396"
+  },
+  {
+    "School Name": "Oakdale Elementary School",
+    "Grades": "PK-4",
+    "City": "Oakdale",
+    "Parish": "Allen",
+    "Web site": "https://oes.allen.k12.la.us/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=100057542774158"
+  },
+  {
+    "School Name": "Oakdale High School",
+    "Grades": "8-12",
+    "City": "Oakdale",
+    "Parish": "Allen",
+    "Web site": "https://okhs.allen.k12.la.us/",
+    "Facebook page": "https://www.facebook.com/bradsoileauohs"
+  },
+  {
+    "School Name": "Oakdale Middle School",
+    "Grades": "5-8",
+    "City": "Oakdale",
+    "Parish": "Allen",
+    "Web site": "https://oms.allen.k12.la.us/",
+    "Facebook page": "https://www.facebook.com/okmsbraves"
+  },
+  {
+    "School Name": "Oberlin Elementary School",
+    "Grades": "PK-6",
+    "City": "Oberlin",
+    "Parish": "Allen",
+    "Web site": "https://obes.allen.k12.la.us/",
+    "Facebook page": "https://www.facebook.com/OBESTigers"
+  },
+  {
+    "School Name": "Oberlin High School",
+    "Grades": "7-12",
+    "City": "Oberlin",
+    "Parish": "Allen",
+    "Web site": "https://ohs.allen.k12.la.us/",
+    "Facebook page": "https://www.facebook.com/theofficialOT"
+  },
+  {
+    "School Name": "Reeves High School",
+    "Grades": "PK-12",
+    "City": "Reeves",
+    "Parish": "Allen",
+    "Web site": "https://rhs.allen.k12.la.us/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=100057208219572"
+  },
+  {
+    "School Name": "Indian Bible Academy",
+    "Grades": "K-11",
+    "City": "Elton",
+    "Parish": "Allen",
+    "Web site": "https://indian-bible@juno.com",
+    "Facebook page": "https://www.facebook.com/profile.php?id=100063566623119"
+  },
+  {
+    "School Name": "Anacoco Elementary School",
+    "Grades": "PK-6",
+    "City": "Anacoco",
+    "Parish": "Vernon",
+    "Web site": "https://aes.vpsb.us/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=61578040541009"
+  },
+  {
+    "School Name": "Anacoco High School",
+    "Grades": "7-12",
+    "City": "Anacoco",
+    "Parish": "Vernon",
+    "Web site": "https://ahs.vpsb.us/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=61571614353908"
+  },
+  {
+    "School Name": "East Leesville Early Childhood Center",
+    "Grades": "PK-K",
+    "City": "Leesville",
+    "Parish": "Vernon",
+    "Web site": "https://ele.vpsb.us/",
+    "Facebook page": " "
+  },
+  {
+    "School Name": "Evans High School",
+    "Grades": "PK-12",
+    "City": "Evans",
+    "Parish": "Vernon",
+    "Web site": "https://ehs.vpsb.us/",
+    "Facebook page": "https://www.facebook.com/EvansHSCCBOE"
+  },
+  {
+    "School Name": "Hicks High School",
+    "Grades": "PK-12",
+    "City": "Hicks",
+    "Parish": "Vernon",
+    "Web site": "https://hhs.vpsb.us/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=100057246587861"
+  },
+  {
+    "School Name": "Hornbeck High School",
+    "Grades": "PK-12",
+    "City": "Hornbeck",
+    "Parish": "Vernon",
+    "Web site": "https://hhs.vpsb.us/",
+    "Facebook page": "https://www.facebook.com/HornbeckHighSchool"
+  },
+  {
+    "School Name": "Leesville High School",
+    "Grades": "9-12",
+    "City": "Leesville",
+    "Parish": "Vernon",
+    "Web site": "https://lhs.vpsb.us/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=100041765415086"
+  },
+  {
+    "School Name": "Leesville Junior High School",
+    "Grades": "7-8",
+    "City": "Leesville",
+    "Parish": "Vernon",
+    "Web site": "https://ljhs.vpsb.us/",
+    "Facebook page": "https://www.facebook.com/LeesvilleJuniorHigh"
+  },
+  {
+    "School Name": "North Early Childhood Center",
+    "Grades": "PK-K",
+    "City": "Leesville",
+    "Parish": "Vernon",
+    "Web site": "https://npe.vpsb.us/",
+    "Facebook page": " "
+  },
+  {
+    "School Name": "Parkway Elementary School",
+    "Grades": "1-4",
+    "City": "Leesville",
+    "Parish": "Vernon",
+    "Web site": "https://pes.vpsb.us/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=61550663653096"
+  },
+  {
+    "School Name": "Pickering Elementary School",
+    "Grades": "PK-6",
+    "City": "Leesville",
+    "Parish": "Vernon",
+    "Web site": "https://pickeringelementary.vpsb.us/",
+    "Facebook page": " "
+  },
+  {
+    "School Name": "Pickering High School",
+    "Grades": "7-12",
+    "City": "Leesville",
+    "Parish": "Vernon",
+    "Web site": "https://phs.vpsb.us/",
+    "Facebook page": "https://www.facebook.com/PHSRedDevils"
+  },
+  {
+    "School Name": "Pitkin High School",
+    "Grades": "PK-12",
+    "City": "Pitkin",
+    "Parish": "Vernon",
+    "Web site": "https://phs.vpsb.us/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=100075995196319"
+  },
+  {
+    "School Name": "Rosepine Elementary School",
+    "Grades": "PK-6",
+    "City": "Rosepine",
+    "Parish": "Vernon",
+    "Web site": "https://res.vpsb.us/",
+    "Facebook page": "https://www.facebook.com/reseagles"
+  },
+  {
+    "School Name": "Rosepine High School",
+    "Grades": "7-12",
+    "City": "Rosepine",
+    "Parish": "Vernon",
+    "Web site": "https://rhs.vpsb.us/",
+    "Facebook page": "https://www.facebook.com/groups/762360824384289"
+  },
+  {
+    "School Name": "Simpson High School",
+    "Grades": "PK-12",
+    "City": "Simpson",
+    "Parish": "Vernon",
+    "Web site": "https://shs.vpsb.us/",
+    "Facebook page": "https://www.facebook.com/SHSBroncos"
+  },
+  {
+    "School Name": "Vernon Middle School",
+    "Grades": "5-6",
+    "City": "Leesville",
+    "Parish": "Vernon",
+    "Web site": "https://vms.vpsb.us/",
+    "Facebook page": "https://www.facebook.com/vmspanthers"
+  },
+  {
+    "School Name": "West Leesville Elementary School",
+    "Grades": "1-4",
+    "City": "Leesville",
+    "Parish": "Vernon",
+    "Web site": "https://wles.vpsb.us/",
+    "Facebook page": "https://www.facebook.com/profile.php?id=100095334414029"
+  },
+  {
+    "School Name": "Faith Training Christian Academy",
+    "Grades": "PK-12",
+    "City": "Leesville",
+    "Parish": "Vernon",
+    "Web site": "https://faithtrainingchristianacademy.com/",
+    "Facebook page": "https://www.facebook.com/FaithChristianAcademy"
+  }
+]

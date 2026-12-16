@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NASA STEM Learning Resources Feed</title>
+  <style>
+    :root {
+      --nasa-blue: #0b3d91;
+      --nasa-red: #fc3d21;
+      --nasa-dark: #0a1628;
+      --nasa-light: #f4f7fb;
+      --card-bg: #ffffff;
+      --text: #1a1a1a;
+      --muted: #5a6570;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: linear-gradient(180deg, var(--nasa-dark) 0%, #122a4a 40%, var(--nasa-light) 40%);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    header {
+      color: white;
+      padding: 2.5rem 1.5rem 2rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 0.5rem;
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      margin: 0;
+      opacity: 0.9;
+      font-size: 1.05rem;
+    }
+
+    .meatball {
+      display: inline-block;
+      width: 48px;
+      height: 48px;
+      background: var(--nasa-red);
+      border-radius: 50%;
+      margin-bottom: 0.75rem;
+      position: relative;
+    }
+
+    .meatball::after {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      background: white;
+      border-radius: 50%;
+    }
+
+    main {
+      max-width: 900px;
+      margin: -1.5rem auto 3rem;
+      padding: 0 1.25rem;
+    }
+
+    .status {
+      background: var(--card-bg);
+      border-radius: 12px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.25rem;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .status.error {
+      background: #fff5f5;
+      color: #c53030;
+      border: 1px solid #fed7d7;
+    }
+
+    .feed-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    article.item {
+      background: var(--card-bg);
+      border-radius: 14px;
+      padding: 1.35rem 1.5rem;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.07);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      border-left: 4px solid var(--nasa-blue);
+    }
+
+    article.item:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.1);
+    }
+
+    article.item h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.2rem;
+      line-height: 1.35;
+    }
+
+    article.item h2 a {
+      color: var(--nasa-blue);
+      text-decoration: none;
+    }
+
+    article.item h2 a:hover {
+      text-decoration: underline;
+    }
+
+    .meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 0.65rem;
+    }
+
+    .description {
+      margin: 0;
+      line-height: 1.55;
+      color: #333;
+      font-size: 0.98rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    footer a {
+      color: var(--nasa-blue);
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.7rem;
+      }
+      main {
+        padding: 0 0.85rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meatball" aria-hidden="true"></div>
+    <h1>NASA STEM Learning Resources</h1>
+    <p>Latest news and features from NASA’s STEM engagement feed</p>
+  </header>
+
+  <main>
+    <div id="status" class="status">Loading feed…</div>
+    <div id="feed" class="feed-list"></div>
+  </main>
+
+  <footer>
+    Feed source: <a href="https://www.nasa.gov/learning-resources/feed/" target="_blank" rel="noopener">nasa.gov/learning-resources/feed</a><br />
+    Page generated for local / offline-friendly viewing.
+  </footer>
+
+  <script>
+    const FEED_URL = "https://www.nasa.gov/learning-resources/feed/";
+    // rss2json converts the RSS feed to JSON and supports CORS, so the browser can load it
+    const API_URL = "https://api.rss2json.com/v1/api.json?rss_url=" + encodeURIComponent(FEED_URL);
+
+    const statusEl = document.getElementById("status");
+    const feedEl = document.getElementById("feed");
+
+    function formatDate(dateStr) {
+      if (!dateStr) return "";
+      try {
+        const d = new Date(dateStr);
+        return d.toLocaleDateString(undefined, {
+          year: "numeric",
+          month: "long",
+          day: "numeric"
+        });
+      } catch {
+        return dateStr;
+      }
+    }
+
+    function stripHtml(html) {
+      const tmp = document.createElement("div");
+      tmp.innerHTML = html || "";
+      return (tmp.textContent || tmp.innerText || "").replace(/\s+/g, " ").trim();
+    }
+
+    function truncate(text, max = 280) {
+      if (!text || text.length <= max) return text;
+      return text.slice(0, max).replace(/\s+\S*$/, "") + "…";
+    }
+
+    async function loadFeed() {
+      try {
+        statusEl.textContent = "Fetching NASA STEM feed…";
+        statusEl.className = "status";
+
+        const response = await fetch(API_URL);
+        if (!response.ok) {
+          throw new Error(`HTTP ${response.status}`);
+        }
+
+        const data = await response.json();
+
+        if (data.status !== "ok") {
+          throw new Error(data.message || "Feed service returned an error");
+        }
+
+        const items = (data.items || []).slice(0, 15);
+
+        if (items.length === 0) {
+          statusEl.textContent = "Feed loaded, but no items were found.";
+          return;
+        }
+
+        statusEl.textContent = `Showing ${items.length} most recent items`;
+        statusEl.className = "status";
+
+        feedEl.innerHTML = items
+          .map((item) => {
+            const title = item.title || "Untitled";
+            const link = item.link || "#";
+            const pubDate = item.pubDate || "";
+            const description = item.description || item.content || "";
+            const cleanDesc = truncate(stripHtml(description));
+
+            return `
+              <article class="item">
+                <h2><a href="${link}" target="_blank" rel="noopener noreferrer">${title}</a></h2>
+                <div class="meta">${formatDate(pubDate)}</div>
+                ${cleanDesc ? `<p class="description">${cleanDesc}</p>` : ""}
+              </article>
+            `;
+          })
+          .join("");
+      } catch (err) {
+        console.error(err);
+        statusEl.className = "status error";
+        statusEl.innerHTML = `
+          Could not load the feed.<br />
+          <small>${err.message || err}</small><br /><br />
+          You can open the raw feed directly:
+          <a href="${FEED_URL}" target="_blank" rel="noopener">${FEED_URL}</a>
+        `;
+      }
+    }
+
+    loadFeed();
+  </script>
+</body>
+</html>

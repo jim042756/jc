@@ -1,0 +1,36 @@
+/* Uniform button sizing for the six STEM navigation buttons */
+.btn.btn-primary {
+  min-height: 3.75rem;   /* enough for two lines of text; adjust if needed */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  white-space: normal;   /* allow text to wrap */
+  padding: 0.5rem 0.75rem;
+}
+
+.btn-primary {
+  background-color: #1a73c7;
+  border-color: #1a73c7;
+}
+.btn-primary:hover {
+  background-color: #155fa0;
+  border-color: #155fa0;
+}
+
+.mt-2.mb-0 {
+  margin-top: 0.5rem !important;
+  margin-bottom: 0 !important;
+  text-align: center; /* Center the text */
+  color: #0d6e6e; /* Set text color to blue */
+}
+
+h5 {
+  color: #0d6e6e;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.card-text {
+  color: #2c3e50;   /* dark blue-gray instead of pure black */
+}
