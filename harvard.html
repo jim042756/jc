@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Harvard STEM Online Courses | CS50 and More</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap');
+        body { font-family: 'Inter', system-ui, sans-serif; }
+        .font-display { font-family: 'Space Grotesk', sans-serif; }
+        .harvard-crimson { background: linear-gradient(135deg, #A51C30 0%, #8B0000 100%); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+    <header class="harvard-crimson text-white py-12">
+        <div class="max-w-screen-xl mx-auto px-6 text-center">
+            <div class="inline-flex items-center gap-2 bg-white/20 px-4 py-1.5 rounded-full mb-4 text-sm font-medium">
+                <i class="fa-solid fa-graduation-cap"></i> Harvard Free STEM Courses
+            </div>
+            <h1 class="font-display text-4xl md:text-5xl font-semibold tracking-tight mb-3">Free Online STEM Courses from Harvard</h1>
+            <p class="text-red-100 text-lg max-w-2xl mx-auto">Including the popular CS50 series and other free-to-audit HarvardX courses. Most can be audited free on edX; CS50 courses also offer free certificates via Harvard’s site.</p>
+        </div>
+    </header>
+
+    <div class="max-w-screen-xl mx-auto px-6 py-10">
+        <div class="bg-blue-50 border-l-4 border-blue-500 p-4 mb-8 rounded-r-lg text-sm text-blue-900">
+            <strong>How free works:</strong> Most courses can be <strong>audited for free</strong> on edX (access lectures and materials). CS50 courses additionally offer a <strong>free CS50 Certificate</strong> when completed via the official CS50 site (cs50.harvard.edu). Optional paid verified certificates are available on edX.
+        </div>
+
+        <!-- CS50 Series -->
+        <section class="mb-12">
+            <h2 class="font-display text-3xl text-red-800 mb-2">CS50 Series (Computer Science)</h2>
+            <p class="text-slate-600 mb-6">Harvard’s flagship free computer science courses taught by David J. Malan and team. All free to take with free CS50 certificates available.</p>
+
+            <div class="space-y-4">
+                <div class="bg-white p-5 rounded-2xl border border-slate-200">
+                    <h3 class="font-semibold text-xl mb-1"><a href="https://cs50.harvard.edu/x/" target="_blank" class="text-red-700 hover:underline">CS50x – Introduction to Computer Science</a></h3>
+                    <p class="text-slate-700 mb-2">The legendary introductory course. Learn to think algorithmically and solve problems efficiently. Covers C, Python, SQL, JavaScript, HTML/CSS, algorithms, data structures, security, and web development. Problem sets from real-world domains. ~12 weeks, self-paced. Free certificate available.</p>
+                    <div class="text-sm text-slate-500">Best starting point for most learners • Official: cs50.harvard.edu/x</div>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl border border-slate-200">
+                    <h3 class="font-semibold text-xl mb-1"><a href="https://cs50.harvard.edu/python/" target="_blank" class="text-red-700 hover:underline">CS50’s Introduction to Programming with Python</a></h3>
+                    <p class="text-slate-700 mb-2">Focused Python course for beginners or those wanting to learn Python specifically. Functions, conditionals, loops, exceptions, libraries, regular expressions, and more. ~10 weeks.</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl border border-slate-200">
+                    <h3 class="font-semibold text-xl mb-1"><a href="https://cs50.harvard.edu/ai/" target="_blank" class="text-red-700 hover:underline">CS50’s Introduction to Artificial Intelligence with Python</a></h3>
+                    <p class="text-slate-700 mb-2">Hands-on introduction to AI and machine learning using Python. Search, machine learning, neural networks, and practical projects. ~7 weeks. Prerequisite: some programming experience (CS50x or equivalent recommended).</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl border border-slate-200">
+                    <h3 class="font-semibold text-xl mb-1"><a href="https://cs50.harvard.edu/web/" target="_blank" class="text-red-700 hover:underline">CS50’s Web Programming with Python and JavaScript</a></h3>
+                    <p class="text-slate-700 mb-2">Build dynamic web applications. Covers Python, Django, SQL, JavaScript, HTML/CSS, and full-stack concepts. Intermediate level.</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl border border-slate-200">
+                    <h3 class="font-semibold text-xl mb-1"><a href="https://cs50.harvard.edu/sql/" target="_blank" class="text-red-700 hover:underline">CS50’s Introduction to Databases with SQL</a></h3>
+                    <p class="text-slate-700 mb-2">Learn relational databases, SQL queries, design, and practical database skills. ~7 weeks.</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl border border-slate-200">
+                    <h3 class="font-semibold text-xl mb-1"><a href="https://cs50.harvard.edu/cybersecurity/" target="_blank" class="text-red-700 hover:underline">CS50’s Introduction to Cybersecurity</a></h3>
+                    <p class="text-slate-700 mb-2">Fundamentals of cybersecurity, threats, privacy, and defensive strategies. Suitable for a broad audience. ~5 weeks.</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl border border-slate-200">
+                    <h3 class="font-semibold text-xl mb-1"><a href="https://cs50.harvard.edu/scratch/" target="_blank" class="text-red-700 hover:underline">CS50’s Introduction to Programming with Scratch</a></h3>
+                    <p class="text-slate-700 mb-2">Visual block-based programming with Scratch. Ideal for absolute beginners, including younger students. Short and approachable.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Other STEM -->
+        <section class="mb-12">
+            <h2 class="font-display text-3xl text-red-800 mb-2">Other Free-to-Audit STEM Courses (HarvardX on edX)</h2>
+            <p class="text-slate-600 mb-6">These can be audited free on edX. Verified certificates cost extra.</p>
+
+            <div class="space-y-4">
+                <div class="bg-white p-5 rounded-2xl border border-slate-200">
+                    <h3 class="font-semibold text-xl mb-1"><a href="https://www.edx.org/learn/data-science/harvard-university-introduction-to-data-science-with-python" target="_blank" class="text-red-700 hover:underline">Introduction to Data Science with Python</a></h3>
+                    <p class="text-slate-700">Foundational data science skills using Python. Intermediate level.</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl border border-slate-200">
+                    <h3 class="font-semibold text-xl mb-1"><a href="https://pll.harvard.edu/course/quantitative-methods-biology" target="_blank" class="text-red-700 hover:underline">Quantitative Methods for Biology</a></h3>
+                    <p class="text-slate-700">Introductory programming and data analysis in MATLAB with applications to biology and medicine.</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl border border-slate-200">
+                    <h3 class="font-semibold text-xl mb-1"><a href="https://www.edx.org/learn/neuroscience/harvard-university-fundamentals-of-neuroscience-part-1-the-electrical-properties-of-the-neuron" target="_blank" class="text-red-700 hover:underline">Fundamentals of Neuroscience</a></h3>
+                    <p class="text-slate-700">Part 1 covers the electrical properties of the neuron. Introductory neuroscience.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white p-6 rounded-2xl border border-slate-200">
+            <h2 class="font-display text-2xl text-red-800 mb-3">Useful Links</h2>
+            <ul class="list-disc pl-5 space-y-1 text-slate-700">
+                <li><a href="https://cs50.harvard.edu/" target="_blank" class="text-red-700 hover:underline">Official CS50 Website</a> – All CS50 courses and free certificate info</li>
+                <li><a href="https://www.edx.org/school/harvardx" target="_blank" class="text-red-700 hover:underline">HarvardX on edX</a> – Browse all free-to-audit Harvard courses</li>
+                <li><a href="https://pll.harvard.edu/" target="_blank" class="text-red-700 hover:underline">Harvard Online / Professional & Lifelong Learning</a></li>
+            </ul>
+            <p class="text-sm text-slate-500 mt-4">Compiled for swlaSTEMinfo.org. Course availability and pricing can change; always check the official pages.</p>
+        </section>
+    </div>
+</body>
+</html>
